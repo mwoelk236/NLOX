@@ -120,7 +120,7 @@ All scripts fix a random seed (`SEED = 0` in `config.py`) so that runs are repea
 
 ---
 
-## Case study: bioreactor
+## Case study: Bioreactor
 
 A constant-volume bioreactor with Contois growth kinetics (Gauthier et al., 1992),
 
