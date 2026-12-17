@@ -211,7 +211,11 @@ The observer matrices are $A = \mathrm{diag}(-1, -2, \ldots, -14)$ and $B = \mat
 An analytical KKL observer is not available for this system. NLOX is compared with two observers that use the model, run on the same test trajectory and started from an initial estimate drawn independently from the initial-condition distribution.
 
 - **EKF** (`EKF.py`), the continuous-time extended Kalman filter with $Q = 0.01\, I_6$, $R = 10^{-4}\, I_2$ and $P(0) = I_6$.
-- **SMO** (`SMO.py`), the adaptive sliding mode observer with $L' = \begin{bmatrix} 0.2 & 0.5 & 0.8 & 0.2 & 0 & 0 \\ 0 & 0.5 & 0.8 & 0 & 0.4 & 0.2 \end{bmatrix}^\top$, $\rho(t) = [\,|x_E - \hat{x}_E|, |x_P - \hat{x}_P|\,]$ and $\epsilon = 0.05$.
+- **SMO** (`SMO.py`), the adaptive sliding mode observer with $\rho(t) = [\,|x_E - \hat{x}_E|, |x_P - \hat{x}_P|\,]$, $\epsilon = 0.05$ and the gain
+
+```math
+L' = \begin{bmatrix} 0.2 & 0.5 & 0.8 & 0.2 & 0 & 0 \\ 0 & 0.5 & 0.8 & 0 & 0.4 & 0.2 \end{bmatrix}^\top .
+```
 
 ### Disturbance
 
